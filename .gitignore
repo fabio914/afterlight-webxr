@@ -1,0 +1,5 @@
+cache/
+certs/
+node_modules/
+snapshots/
+cache.before-restore-*/

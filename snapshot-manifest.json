@@ -1,0 +1,668 @@
+{
+  "upstream": "https://afterlight-piscine-des-ormes.openai.chatgpt.site",
+  "entry": "/assets/index-DTApfuKV.js",
+  "created": "2026-12-12T18:51:58.992Z",
+  "totalBytes": 131475922,
+  "files": {
+    "/art/annex-atelier.webp": {
+      "size": 657506,
+      "sha256": "a77741fb3882aa46a3c6df0394716deeafbd90fd9c86a52e77239ee7656de747"
+    },
+    "/art/annex-letters.webp": {
+      "size": 49798,
+      "sha256": "aa50b7d3329f5c1c0005522f192269833b43b91377ff067ff5352cf5913a6817"
+    },
+    "/art/annex-papers.webp": {
+      "size": 658172,
+      "sha256": "81f24bc3677b1ad51e5fbc5ecb32989b54d5402f565669be30bf119b7cde4f48"
+    },
+    "/art/annex-surfaces.webp": {
+      "size": 579400,
+      "sha256": "82e7aa183c81a5c5016b60ee5b079a68df135dafa1d3ad6e6bc8a323d644e57c"
+    },
+    "/art/breach-clay-n.webp": {
+      "size": 264038,
+      "sha256": "64712d863c8a86142cc42f0750ae3aed1598443a556adc58b09f9963ba58ae9a"
+    },
+    "/art/breach-clay.webp": {
+      "size": 263358,
+      "sha256": "8dac41eac01546ab57e7ade15fc7a55f2700e36e3ae6e5a23604086fc82f02db"
+    },
+    "/art/courtyard-contact.webp": {
+      "size": 1424,
+      "sha256": "79595e37fbcb7ebf145451fc6846c2efc781d4b4b3d2e690fed4ae2f2d10aea1"
+    },
+    "/art/courtyard-n.webp": {
+      "size": 262008,
+      "sha256": "3c9789a5434aae772ca4495e5d410ed44ac5bb7b9ae5a76cb1fa6089a1ff7ae8"
+    },
+    "/art/courtyard.webp": {
+      "size": 579620,
+      "sha256": "ce61eda9c1c038c9bec7ee044891ba3dc83380cdc1011f9bf7dd8f14ae42b321"
+    },
+    "/art/ephemera.webp": {
+      "size": 776684,
+      "sha256": "becc69fa30e1cd29e60e816bf72c54a753c9066d3b6c073c1ffa8f3f37720ffd"
+    },
+    "/art/filtration.webp": {
+      "size": 775816,
+      "sha256": "de6463c041f7dfe0f2c9834ffa1078022edb0e17fae0d2371cb2d6b102a38a41"
+    },
+    "/art/gallery-argentique.webp": {
+      "size": 364560,
+      "sha256": "e2062c34d14df148531d71dbee3dea56c51a8b267f4566d17d4c787a77746266"
+    },
+    "/art/gallery-bois-n.webp": {
+      "size": 324238,
+      "sha256": "bd20220513bd8f5fcb90fcdd4e1b5036f8f09e9cf46dd8c44b5f46f72df92fe3"
+    },
+    "/art/gallery-bois.webp": {
+      "size": 895046,
+      "sha256": "864c786f7718b1b88c2f16f22140211de892db93b7b2ca2b909a04adf62ff556"
+    },
+    "/art/gallery-faience-n.webp": {
+      "size": 342416,
+      "sha256": "3fcbda35bd21700b0599e777949fbb9a12d454074a76cac316e35d95dc7af53c"
+    },
+    "/art/gallery-faience.webp": {
+      "size": 889016,
+      "sha256": "08dd3a719190a153a58bed84694552fefbb1259b2f17820d71b233e94eaadb52"
+    },
+    "/art/gallery-lin-n.webp": {
+      "size": 155578,
+      "sha256": "622ddc42f4142cb5a66de06d7325a124fc669cac0eab30889c4ca960091d6b12"
+    },
+    "/art/gallery-lin.webp": {
+      "size": 906060,
+      "sha256": "2c094702c42314e9b6acd07ae2ffd61e029e0ca2b2903a0464ed6e526c21c2c9"
+    },
+    "/art/gallery-numeros.webp": {
+      "size": 109464,
+      "sha256": "22de9989625605eafd8e6751d8a65d2e46a49e8a4dbcfffc7ca9b3ccbb3f67de"
+    },
+    "/art/graf-enamel.webp": {
+      "size": 1877784,
+      "sha256": "cebfa3676bc79d65d88d20add3a89c105fbb973f0de50a451438b031e6d6653d"
+    },
+    "/art/graf-foyer.webp": {
+      "size": 983590,
+      "sha256": "fa3e3e8745287487c6cddbd0990d778befcd587f244bea926061106ce4de2e4d"
+    },
+    "/art/graf-pieces.webp": {
+      "size": 2253568,
+      "sha256": "f98d614760580f9c24f8d28647bdb19026a11dad988adff72b9ff3443c244cd6"
+    },
+    "/art/graf-scraps.webp": {
+      "size": 1685752,
+      "sha256": "33ab43b686e2b0d2a50dac154be922288540d5babb88a06792d73397769c18b7"
+    },
+    "/art/graf-sprays.webp": {
+      "size": 2606870,
+      "sha256": "f931c7dc69d4c3d54ee35212a2aaf4b532af33c3e9618023268fdcfe505299e1"
+    },
+    "/art/infirmary-fieldbook.webp": {
+      "size": 764722,
+      "sha256": "ae4055af4bdbf60d6f2554acf4fc75d1a2cf3e6633aaccee2a6e61096fa6287d"
+    },
+    "/art/infirmary-forms.webp": {
+      "size": 95386,
+      "sha256": "87795c4fbca584b81b59a95e2fab8ac5968f500932e34bb0c144636770557ff7"
+    },
+    "/art/litter-doors.webp": {
+      "size": 500772,
+      "sha256": "83dc16db5045f1d62978ae419ef0a38d788ec73c71f51891d34ff87ec1907871"
+    },
+    "/art/litter-grit.webp": {
+      "size": 569826,
+      "sha256": "7499d518c2da768e165a8ff4588dd497bf9820a652b16866ffa7188475ab2520"
+    },
+    "/art/litter-leaves.webp": {
+      "size": 637090,
+      "sha256": "6a67b0573768ef50e8ce6922e4369c096bcc7a045cbe471e2f38be98e06453cc"
+    },
+    "/art/litter-mud.webp": {
+      "size": 738488,
+      "sha256": "449293b406cda195ed74911896f08243d2fe501d55416052f5ce27c31fb0a75e"
+    },
+    "/art/litter-packaging.webp": {
+      "size": 340586,
+      "sha256": "dd232f2e492841336d2171c10fc2c5453c864aaff624b5b343efa68539c3668c"
+    },
+    "/art/litter-papers.webp": {
+      "size": 517310,
+      "sha256": "e00f6c0c39d77060ebca89a4fb0ada7adf919af553f97fb1dfd46dd0a0b04b2c"
+    },
+    "/art/litter-rags.webp": {
+      "size": 527862,
+      "sha256": "5f88897d58e32d677deec698bde3c41b3749d86da378b5841279d44fb97421ff"
+    },
+    "/art/litter-squalor.webp": {
+      "size": 484988,
+      "sha256": "b08874bbc57a0ecf84e3b7a675a48e7a063c1ad5e608f8e5320456af09a7abbe"
+    },
+    "/art/litter-sweepings.webp": {
+      "size": 522946,
+      "sha256": "5881685419bccdb958092aa257dc4d5bfb8dd6a873cb5ce5a2ace20fdb4b7a6b"
+    },
+    "/art/locker-enamel-n.webp": {
+      "size": 100074,
+      "sha256": "029ad2c786cb60cada3272159f12ed4ee79fd93a3127444e21bdb687c9ae50a9"
+    },
+    "/art/locker-enamel.webp": {
+      "size": 201652,
+      "sha256": "d3a87987cb0d2e8c49a6e4d340de5bd05f35dad8a7b787ca79d3bd9a66e52803"
+    },
+    "/art/locker-ink.webp": {
+      "size": 78848,
+      "sha256": "3cc1d51212c02d4e6deb44418e096e732cbfb632aa0a90c0a1d7d480fca7bc63"
+    },
+    "/art/poolprops-numerals-n.webp": {
+      "size": 753898,
+      "sha256": "325b4b9da0044dfcfb119fa6c754ba97fc0e1faa8c952c72031af32bea0d9f84"
+    },
+    "/art/poolprops-numerals.webp": {
+      "size": 1025468,
+      "sha256": "1d762062cb8009a916399671da6eac5fd61cbeac050e13ff9974288825472204"
+    },
+    "/art/poolprops-rust-n.webp": {
+      "size": 757274,
+      "sha256": "6c6432701df1dbb4782cbf3f04b2f73a7326fe6dc7a0f13da11e6674d7e13517"
+    },
+    "/art/poolprops-rust.webp": {
+      "size": 987538,
+      "sha256": "57a972c5a93bd715d4492dc36b021ec9c45f572107244fbf6e2d9665d061e7b6"
+    },
+    "/art/poolprops-surfaces-n.webp": {
+      "size": 587072,
+      "sha256": "491b2e17cd03d27fd2c6eefa4acd6f0b86b0c96445e8c163dd5ad35cb1ec614d"
+    },
+    "/art/poolprops-surfaces.webp": {
+      "size": 904824,
+      "sha256": "0a27239bbf9b755204da7da2699103d774f836785ea693e3cadbb1d501eb5e4b"
+    },
+    "/art/poolprops-tickets.webp": {
+      "size": 325902,
+      "sha256": "b56019865ae013df899a1697aa7b0838036f570c295f06bc858ff6e2be5f66be"
+    },
+    "/art/roof-glass.webp": {
+      "size": 578906,
+      "sha256": "28d19a12cb1ec62f833edf92ad259a91df1a2b6c018e8e0f86124ac63b923353"
+    },
+    "/art/roof-weather.webp": {
+      "size": 485026,
+      "sha256": "5dead4d54875eb1f41cc92bdd6626c410ec3c02c0bca4ec9a61b11c0c1a99314"
+    },
+    "/art/services.webp": {
+      "size": 783186,
+      "sha256": "ce705330526707e76a30edf3e6d68278f0dfb3ba354116610b831a797dfced6a"
+    },
+    "/art/showers-heron-n.webp": {
+      "size": 371770,
+      "sha256": "fd00f131699fde787ea7d912fcb6d437f387803fdb1888174fd97e11ccea9b35"
+    },
+    "/art/showers-heron.webp": {
+      "size": 952664,
+      "sha256": "599cc17261a02eb17116c9dae23f81a199fb5737c634e713a493db2eedfed412"
+    },
+    "/art/showers-plate.webp": {
+      "size": 292734,
+      "sha256": "3b03eb943b2fc444d346395a2fcb427ad16716b5195880426865f9c894502fa9"
+    },
+    "/art/souvenir-rug.webp": {
+      "size": 855748,
+      "sha256": "eef50b3385d4c6a9ba1dcb04f1f8eddd8a031d10f0158eaabbd4995eedf553d5"
+    },
+    "/art/upholstery-n.webp": {
+      "size": 576776,
+      "sha256": "844054d9c9d6b05be9b124d4a5a74184b9720c0aeddea4dfd37d31e0255a812c"
+    },
+    "/art/upholstery.webp": {
+      "size": 778124,
+      "sha256": "6b6301c2df49d6565ade3b626d081a572dc2b3eb06950616cabca9d217d0750d"
+    },
+    "/assets/acoustics-C9QIldX4.js": {
+      "size": 63163,
+      "sha256": "b6f1bb207d495141711ff2bdc060f28780fa665ebf3bc5ff1b804c6df74d9796"
+    },
+    "/assets/debris-B8AB8Ast.js": {
+      "size": 244277,
+      "sha256": "fbfd4a7b760f092a2e960f3e9f37fb289a7b63360cbb53e472b0376373414c2f"
+    },
+    "/assets/engine-CEso3FrM.js": {
+      "size": 351393,
+      "sha256": "178dd6c0611022013607ff832ae33a2cbdcd56b2f1c63f3b90717dad12aafe21"
+    },
+    "/assets/geometry-BBNZXyrf.js": {
+      "size": 208099,
+      "sha256": "c88cdeaf420e4c150b8c518ee5b4aae00247e35cd7d49f6eff4f92525b526833"
+    },
+    "/assets/index-DTApfuKV.js": {
+      "size": 254113,
+      "sha256": "1effd9c73802b9c723311f583b88ea826429de41e13a674fd2f2adb9d4ed799c"
+    },
+    "/assets/index-zLJ3C2Ft.css": {
+      "size": 6194,
+      "sha256": "b2916f1a3a19dd07bddf8c0939568dbc1d457fb3fd8355b73352f9e3504fdcf0"
+    },
+    "/assets/iris-MHN2Q0_A.js": {
+      "size": 113922,
+      "sha256": "e1baa134b00870f3bfa36c262303eda959db1d2e7889b21f65089f52276ffbcf"
+    },
+    "/assets/opening-D3ja6csw.webp": {
+      "size": 72562,
+      "sha256": "328b444606a5bc73f28a2d24c2e6890b3c38de59a325b64d37a5cc2fc2f16f8b"
+    },
+    "/assets/pool-DNbJjOFX.js": {
+      "size": 408597,
+      "sha256": "b89140b198c27a46c13a8fbd23bd31d158ad714efa3d399e5d7140c0d7239b4b"
+    },
+    "/assets/scree.worker-0HoopEZn.js": {
+      "size": 4386,
+      "sha256": "c1778740a453bf99baa3ecdca442ab98fe20e0da27184e37d1b94821da7c598d"
+    },
+    "/assets/teaching-eHA2CYsn.js": {
+      "size": 251707,
+      "sha256": "fa864f3f516f9b3ebdb96f55bf8871aff2d5a777086e9ac7cffe8bd1a7756ffb"
+    },
+    "/assets/textiles-C-hr_vtY.js": {
+      "size": 19106,
+      "sha256": "96445b3599688c07ecdaa331e721b7fc8d4a17d5fad839ab4cc526a521e9fe47"
+    },
+    "/assets/wing-BO8XVcsT.js": {
+      "size": 210832,
+      "sha256": "b22c031baba2132f5b46a0eebf4b1c6a5eec8e42aa3e3454fc4f3f6767d3f1dd"
+    },
+    "/env/yard/bains.webp": {
+      "size": 455888,
+      "sha256": "b78c08930d2bf3ea7c582dbb5ff0808f02d570b78cb77afdaba47c48960b1a68"
+    },
+    "/env/yard/bark-n.webp": {
+      "size": 219070,
+      "sha256": "8cdb468db7532bdc5f8b1577197e1233b44c6eb17a7e98109bec3bb8d10901d3"
+    },
+    "/env/yard/bark.webp": {
+      "size": 296292,
+      "sha256": "08492c6b257b5014722e80d338af73dcc74f22976b8706676f387d2bae24df22"
+    },
+    "/env/yard/fourgon-n.webp": {
+      "size": 194434,
+      "sha256": "c600ae47838ea44230e7ea0041e57d6ad1b1537561e59ce1b60d4310e88f7f2d"
+    },
+    "/env/yard/fourgon.webp": {
+      "size": 511956,
+      "sha256": "c1863228feca1d9abd5f3ebe9a4c6835a9eef770858aabac398320b16b570759"
+    },
+    "/env/yard/ivy.webp": {
+      "size": 260226,
+      "sha256": "f6dfced60ccb0f51e5e8a1f4ee25a88adb99fbeb03765fd7a2efc69c7f6203f9"
+    },
+    "/env/yard/leaves.webp": {
+      "size": 1345812,
+      "sha256": "0d2789c4031f49ad839f5218c7957ee6c37ee31662edd6bf0572352ac293544c"
+    },
+    "/env/yard/margins.webp": {
+      "size": 636876,
+      "sha256": "23a275371c5488017eec15e5d41bde71c07ec68d0135468e3d09020bb44b561c"
+    },
+    "/env/yard/mill.webp": {
+      "size": 538512,
+      "sha256": "af0386bdab37016971073ffed91c0d242db3c7faccbd9acff3168baebe751b7d"
+    },
+    "/env/yard/notices.webp": {
+      "size": 487642,
+      "sha256": "22a3d354a32c8ba250d91161dbb44a5093809bbf7e4a3d032de67fbe9b681ce2"
+    },
+    "/env/yard/paving.webp": {
+      "size": 577984,
+      "sha256": "72a031bad58494f8aef6949f72647f89224c49712509ee9c6c488c8c722d17f2"
+    },
+    "/env/yard/roofs.webp": {
+      "size": 406796,
+      "sha256": "33c276204bfee81a23a07c69806da094f38f6beef96ab1ead07d13acbbe0ea38"
+    },
+    "/env/yard/rue.webp": {
+      "size": 430850,
+      "sha256": "8e8c2b799a60e16d8cfafd68d99d78ed8609f4bd0ecb82bac4aee314082212ea"
+    },
+    "/env/yard/shade.webp": {
+      "size": 2262,
+      "sha256": "7106a5a5baae489e3695383219f3c730d5539a16ee681614278daf8093cf4065"
+    },
+    "/index.html": {
+      "size": 7995,
+      "sha256": "84c01753ee6ae9658fdd84b53862cc943ff4a003bb39bcfeab9d4d4bf93be44e"
+    },
+    "/iris/basin-frieze-n.webp": {
+      "size": 312052,
+      "sha256": "777e5eac4623f9fb5ef073ed15d73d7a6d7a575f3b5e23971ce61ef875bee7c9"
+    },
+    "/iris/basin-frieze.webp": {
+      "size": 310074,
+      "sha256": "f0003c2cbb08d438ab81337a8f578a15278a94d5493c6029988c79a398e17168"
+    },
+    "/iris/basin-heron-n.webp": {
+      "size": 708532,
+      "sha256": "876bdeceaf29201cb1a9498f167f524e3c0745f135b483150c8f60087a707ea9"
+    },
+    "/iris/basin-heron.webp": {
+      "size": 3813954,
+      "sha256": "d9590e61314c47cb1a8258667a8c353a4e4571c2f0def300270ffc9a9bf07289"
+    },
+    "/iris/court-intarsia-n.webp": {
+      "size": 332646,
+      "sha256": "99993591dd17c471aaff5596a6b85d4693acaa3132f82c86e9ddc65d31615ab7"
+    },
+    "/iris/court-intarsia.webp": {
+      "size": 975296,
+      "sha256": "90594b7e8450b25f191deb1bc535f41d8f2ee1d6023f4bb3697a66882b06009d"
+    },
+    "/iris/iris.webp": {
+      "size": 7476552,
+      "sha256": "e04404a9a0e8eed18e200feb16dce968cbe274f45979b31e69c1447339227478"
+    },
+    "/iris/link-enamel.webp": {
+      "size": 1196262,
+      "sha256": "968b3365cee025bcbb18496cf24d9157a867d70da9ac4ce505206e3d73b1eec0"
+    },
+    "/light/charts.json": {
+      "size": 123680,
+      "sha256": "5bbfbea18fdced249b8970552f83fa17cdbed29672f68f74df404fefaa2a55ea"
+    },
+    "/light/contact.bin.gz": {
+      "size": 1161736,
+      "sha256": "de18283d38bcbf4e539ecefb3f62643fb0d27c3e59ea86704ec17d2dc4e2174f"
+    },
+    "/light/garden.bin.gz": {
+      "size": 7654847,
+      "sha256": "75f40d26bc0fefda1dcddcef396535c991692d98108f01c93f90c9f4bed27bb7"
+    },
+    "/light/irradiance.webp": {
+      "size": 4089542,
+      "sha256": "15ce8c4916a26f9125b3a194a32d6b4725c723d70f2fc5529dfb3d40c16782ca"
+    },
+    "/light/specular.webp": {
+      "size": 2152372,
+      "sha256": "18f0049ec8e63446e1e6fbb2cfe9e2ab182394f99a1cbbcd7df63ef27a12c669"
+    },
+    "/light/volume.bin.gz": {
+      "size": 7752548,
+      "sha256": "079e8a813b1ebfd48ec46910dcc97cfd58e52044d4f202806a4768a8b35ee345"
+    },
+    "/second/approach-clock.webp": {
+      "size": 22238,
+      "sha256": "e767bfa8c32ab40b0fa7f437715c7e73d974e1aee5e6885e79a35726cf092577"
+    },
+    "/second/approach-mural.webp": {
+      "size": 71042,
+      "sha256": "518b445c2d7914d3bbf513156bc4e4b383e153f9e21c24f9433b47555242abc8"
+    },
+    "/second/approach-print.webp": {
+      "size": 508648,
+      "sha256": "1249e036de87a556a5e10032882e308d6d4d85b9f0e8a360b12e5abcd78c0508"
+    },
+    "/second/gardens-beds.webp": {
+      "size": 571988,
+      "sha256": "e7bff8542164b5c74b72ea4e1e24a905d035672ce897d3aca337d00f2195b672"
+    },
+    "/second/gardens-grass.webp": {
+      "size": 631878,
+      "sha256": "338d3f318c4932ffa08ed1d78c3765298e8549fc91b93d8417fe29cdd597c6a3"
+    },
+    "/second/gardens-laurel.webp": {
+      "size": 344752,
+      "sha256": "0d2898dea0c22d70f548d5e899ba8b45174090149bde9ed1636a998098a516ff"
+    },
+    "/second/gardens-print.webp": {
+      "size": 324170,
+      "sha256": "456115b7753bdc4050686d3ea0d957acbc820af72ae3f81db6d1a5efd168b050"
+    },
+    "/second/hall-print.webp": {
+      "size": 431388,
+      "sha256": "0acdc63ce42141adc8b54f169ada48945cd4d15e22ad069774f137d5a3316000"
+    },
+    "/second/lighting/angular.bin.gz": {
+      "size": 6195036,
+      "sha256": "182bfcf9cbbb0acc9f28ba7f613fc5bdb8fe2b4a63002a4a4b0ae930bde3fa8c"
+    },
+    "/second/lighting/contacts.bin.gz": {
+      "size": 2817155,
+      "sha256": "fddeedd6b583094dc297ea3793235f4a6c5beade26939b33503fe4ac7249c5fb"
+    },
+    "/second/lighting/data.json": {
+      "size": 594,
+      "sha256": "f410792cde81224dbf1166ea8c7efe4c9d5f080d0f86bf1d7adbc732090fc13c"
+    },
+    "/second/lighting/indirect.webp": {
+      "size": 1370038,
+      "sha256": "93c2d5506224a580c24dfaf52160f67f2737f73e50f118f1839b53da095f8e1b"
+    },
+    "/second/lighting/specular.webp": {
+      "size": 3716508,
+      "sha256": "7cf531484a6646f748d51e4c835f9b79857cba422f634df22eb7262f1a660e10"
+    },
+    "/second/link.webp": {
+      "size": 504710,
+      "sha256": "36189daf0b1198caf7fe8b5de16e823f6eaf65b6547a5ebcb48120da02da5a5c"
+    },
+    "/second/plates.webp": {
+      "size": 219892,
+      "sha256": "389b0c39e4f11e61c48eda865a4a64b4943073573711beb6690ee0e3a908e495"
+    },
+    "/second/play-fresco.webp": {
+      "size": 178472,
+      "sha256": "23236f3cb6ab8867279aa7c28ecf322c133081b733370c4bd72349dd4ee3e3e8"
+    },
+    "/second/play-signs.webp": {
+      "size": 115176,
+      "sha256": "d8662058a03b79a6fcddc7f12a29c3986abb93b58465fdf245087f8cfa0a7786"
+    },
+    "/second/toys.webp": {
+      "size": 369978,
+      "sha256": "56533978909082525c85a37ce1829fd014c4e4b06f373f075c7faaa199d6428a"
+    },
+    "/surface/brick-n.webp": {
+      "size": 892214,
+      "sha256": "f38dffc0b37a48a53e88cbaf099507406f7bfe41ba0fab4fb8e817d6c9214b2f"
+    },
+    "/surface/brick.webp": {
+      "size": 787278,
+      "sha256": "470591a748370278d5966a82b0449c66f8b62391bd00834c1e05bbd792fdb9b2"
+    },
+    "/surface/castEnamel-n.webp": {
+      "size": 481866,
+      "sha256": "9fce80029333a6395594e095833e2bfc469f48605c61adccf3938f32f545ea88"
+    },
+    "/surface/castEnamel.webp": {
+      "size": 477162,
+      "sha256": "3d8d09b6d23b33af98de2718e8507382f66c4f6340549109da1be5bf07a2c928"
+    },
+    "/surface/ceiling-n.webp": {
+      "size": 651744,
+      "sha256": "6bc967d7617cd959bb56e5be08220c957b2918adfe34c80528d48f029cc4d2cf"
+    },
+    "/surface/ceiling.webp": {
+      "size": 597692,
+      "sha256": "df21bcff24942217f47c85d130008679d803155dc85d24319995e94d8b3ea956"
+    },
+    "/surface/concrete-n.webp": {
+      "size": 714974,
+      "sha256": "9c47e4f557935af7121ffd558a2c4a7c81bc35fb84490a74e450e484ec9bc8d6"
+    },
+    "/surface/concrete.webp": {
+      "size": 573774,
+      "sha256": "3bd2f4e0c40a272abe222db25cf2529ddac095de15aad8cade5a0675c33e3c60"
+    },
+    "/surface/damaged-n.webp": {
+      "size": 693068,
+      "sha256": "be7565f34cf62e85a22eb66ec7b306b6ea2795b262892590d5063b961342ae41"
+    },
+    "/surface/damaged.webp": {
+      "size": 633226,
+      "sha256": "ed22634b69abc48e11e540965303fe800f0b389cc347c976078fa80cf31f2c6d"
+    },
+    "/surface/deck-n.webp": {
+      "size": 638752,
+      "sha256": "0b1e203f7427821f38d605c7df0ee78b289b81b45eace201374984c96d354e13"
+    },
+    "/surface/deck.webp": {
+      "size": 595418,
+      "sha256": "6d3f8bd28227791c8d3f2ef5666bc4b757be0759b0086c0bc1a2569d37e6806f"
+    },
+    "/surface/dirt-n.webp": {
+      "size": 768160,
+      "sha256": "acf6c6be6d7a11e65a5c71ed205d67ba26f9cd8da736c74de325c8e102dad4c9"
+    },
+    "/surface/dirt.webp": {
+      "size": 719054,
+      "sha256": "1bb7cef594e978ed5ef6323d49c2c408fc9c37ecaf4051af2b76c4a29e22fe7e"
+    },
+    "/surface/fabric-n.webp": {
+      "size": 157218,
+      "sha256": "4b0945e89b271410b51574d5882131c9cff26a80a5f6974934d3866700aaf58d"
+    },
+    "/surface/fabric.webp": {
+      "size": 171024,
+      "sha256": "a676a15ddfc2733173b12d755632f70d0aebbd6560cf06de508a06f6d42b0bd5"
+    },
+    "/surface/floor-n.webp": {
+      "size": 808318,
+      "sha256": "54b7920cde55a1d61932226f18f1da716069171b5b93462934d2f333aa731609"
+    },
+    "/surface/floor.webp": {
+      "size": 595378,
+      "sha256": "df9d030d1b7772d958ebb8f197e26fd148f8be7940914d438ec5778c764b447c"
+    },
+    "/surface/glass.webp": {
+      "size": 439344,
+      "sha256": "f6de6ac86a476ec581a1ce1413e8690b3524d6571cba45caaa2f9dec33df356b"
+    },
+    "/surface/glassbreak.webp": {
+      "size": 333430,
+      "sha256": "585dfe442106a4be5dda272c9752665fe5056e21711cac28da6ea3b77e403507"
+    },
+    "/surface/glaze.bin": {
+      "size": 65536,
+      "sha256": "b73e9e97c428c3b780487d712b15d3e7a894f46a1169a952fcc318f459a8f3de"
+    },
+    "/surface/hardware-n.webp": {
+      "size": 346412,
+      "sha256": "3fcbab446d24e0ce85bce031d080bbe33b5c0790460578621b64e3b077cf0a49"
+    },
+    "/surface/iron-n.webp": {
+      "size": 169174,
+      "sha256": "bf064a8ef4b5ef8da088f72cd695c87d09935329b71a4142ba6e451a1fef34bf"
+    },
+    "/surface/iron.webp": {
+      "size": 152122,
+      "sha256": "0adc08186a033137ee21206bb4a5bc3ae8964035281951b5da654abd04abca2b"
+    },
+    "/surface/ivory-n.webp": {
+      "size": 316970,
+      "sha256": "e77285583da72488f232d6f6ae9ce09134789e254454218bd48d9ae79702f845"
+    },
+    "/surface/ivory.webp": {
+      "size": 304504,
+      "sha256": "ba1fbf8168a7271f408a61a8455ec1fb5f211cfed620bb15213d4052a0dc73df"
+    },
+    "/surface/kraft-n.webp": {
+      "size": 448060,
+      "sha256": "beff0dcd3a2447fa6539b51c82dae234233a398f4558847df9a9fd4b09e5d27e"
+    },
+    "/surface/kraft.webp": {
+      "size": 598950,
+      "sha256": "c3ac08515982502992e1514363812fc2ef2759e40c7119c2fd6f504acd12b7c4"
+    },
+    "/surface/lagoon-n.webp": {
+      "size": 302316,
+      "sha256": "46f241e27f5bfe803cf48bddaa8492884acc731113bf67242742afee1478244d"
+    },
+    "/surface/lagoon.webp": {
+      "size": 302536,
+      "sha256": "fa7b1fcf9aa1b3e70be9e03c025a229554ee7baed1b0ce6fdbc155baa07adbeb"
+    },
+    "/surface/mosaic.webp": {
+      "size": 1051596,
+      "sha256": "45280f0170fd2fd333745ac3001464d8f74e8008fd39a509d0a5bfbda23f84eb"
+    },
+    "/surface/paint-n.webp": {
+      "size": 788874,
+      "sha256": "72d8c3cb6515c704c299d8496945a2fc5683f97346897f4be07f7ca84ff37bea"
+    },
+    "/surface/paint.webp": {
+      "size": 511788,
+      "sha256": "4a98b60500371bf27cd7d3b9ebc534e5e5ae8e56298366cdc19899185dc712b7"
+    },
+    "/surface/paper-n.webp": {
+      "size": 101916,
+      "sha256": "1231023bf4b4f91d8ecb39bac3373df93618d8fbf961194baebddfff02ae24b2"
+    },
+    "/surface/paper.webp": {
+      "size": 104608,
+      "sha256": "05ffb9be59c285612d5b03cc94eda93f54853b7e54f7f70a06c880bcd828497c"
+    },
+    "/surface/plaster-n.webp": {
+      "size": 889528,
+      "sha256": "96ee49273a45c7bbe6e34b6aff60141f40711bccdcff60e6e86f3431abed0a8e"
+    },
+    "/surface/plaster.webp": {
+      "size": 607258,
+      "sha256": "06004b5d0ebced03a8cc1040c1e5add6bb8bb5717ec5d3353382990d25b7b8d1"
+    },
+    "/surface/polyfilm-n.webp": {
+      "size": 438072,
+      "sha256": "777369b1663c38aeb37f3c3ccf370b38e1e2a747599e7d329df6bcd107983ec5"
+    },
+    "/surface/polyfilm.webp": {
+      "size": 185902,
+      "sha256": "2fa58bc53e284debc7bfb3094ed020763c6733c3411624d47ae3b193c5928c47"
+    },
+    "/surface/rust-n.webp": {
+      "size": 167360,
+      "sha256": "cf26d4a6e52770af3de6218c15eaa5a3359c372d425adcd3dec09af7a5706ed1"
+    },
+    "/surface/rust.webp": {
+      "size": 166226,
+      "sha256": "99b4cdc912b2b54a2cd22d8a30946c8d5994ca4ce0475eb62cdb6b932923a069"
+    },
+    "/surface/screed-n.webp": {
+      "size": 754176,
+      "sha256": "d0a2aeafbf361461db36a5c7c37f30951c030001d99f3f2d3b86453a34966266"
+    },
+    "/surface/screed.webp": {
+      "size": 725470,
+      "sha256": "ea92680ffc81fba6782b6211cf3f9223b77a6fd7d3fbd5d6ba6389c8ba0b44a0"
+    },
+    "/surface/stipple.bin": {
+      "size": 131072,
+      "sha256": "cae1054c47ac8aad76cf35bcdd0d69ab5fff6b4b4dee284de3e4dfd24f0ede6c"
+    },
+    "/surface/tile-n.webp": {
+      "size": 757720,
+      "sha256": "8cf825a1a532292f1bda478b0b2c87a88f6fd25fc88e9c074065a16c7b034b99"
+    },
+    "/surface/tile.webp": {
+      "size": 561266,
+      "sha256": "cb99c17b0c678cf43158a5dfca616838ee8859da09c653e5e10079f97df65eb4"
+    },
+    "/surface/traces.webp": {
+      "size": 1156112,
+      "sha256": "d856f6f3aa70c2bff88c76c72c56919f8ce651b945a291961433a1ef0838caad"
+    },
+    "/surface/weather-n.webp": {
+      "size": 2800760,
+      "sha256": "c2e80e38c5fdd192b95b862c4ae0009fab371db81cf1b36cfba1b7b1f46882fa"
+    },
+    "/surface/weather.webp": {
+      "size": 3117724,
+      "sha256": "f3d7bbe4451621db811fd1539508bacc68a17c29d1e1f809baaca0a7949fc950"
+    },
+    "/surface/wood-n.webp": {
+      "size": 657042,
+      "sha256": "1eff6351749531814cfca889c26ca4e23d937c6f3a612b50899d8a412bfc1c20"
+    },
+    "/surface/wood.webp": {
+      "size": 671850,
+      "sha256": "3a4dc14c18a5d4ae5d08620e5708ef55304468faea2dfab802ae0768e4efcfbb"
+    }
+  }
+}
