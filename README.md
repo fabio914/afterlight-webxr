@@ -120,3 +120,9 @@ Chrome through enter VR → walk → capture both eyes → exit:
 npm i playwright-core@1.35.1 --prefix /tmp/pw
 node test/smoke.mjs /tmp/pw/node_modules/playwright-core /tmp
 ```
+
+## License
+
+The code in this repository is under the [MIT License](LICENSE). It covers only this project's
+own files. The Afterlight demo that the proxy loads, and everything in `cache/` or a snapshot
+archive, belongs to its authors and is not covered by this license.
